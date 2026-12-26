@@ -22,7 +22,28 @@ class Stack :
         return len(self.items)
 
     def display(self):
-        print(f"Stack Items in order of Top to Bottom : {self.items[::-1]}")
+        return f"Stack Items in order of Top to Bottom : {self.items[::-1]}"
+
+container1 = Stack()
+
+# print(container1.display())
+
+container1.push("CodePy")
+container1.push("Python")
+container1.push("Agentic AI")
+container1.push(True)
+container1.push(f"Score is : {99}")
+# print(container1.display())
+
+container1.pop()
+# print(container1.display())
+
+
+# print(container1.peek())
+# print(container1.is_empty())
+
+print(container1.size())
+print(container1.display())
 
 
 
