@@ -1,6 +1,7 @@
 # If the details are same - Right would move and left would stay fixed and would have no change
 # If the details are different - left would go forward and the new spot of would be copied in left 
 
+#WORKS FOR ONLY CONSECUTIVE Duplicate Values
 
 def sameDirSearch(detail):
 
