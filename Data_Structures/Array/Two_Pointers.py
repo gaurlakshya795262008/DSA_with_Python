@@ -18,6 +18,7 @@ def magicFind(value,target):
 
     return []
 
+#here number must be sorted
 marks = [1,2,3,4,5,6,7,8,9]
 
 result = magicFind(marks,71)
