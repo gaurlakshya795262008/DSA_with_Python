@@ -1,4 +1,8 @@
-def meow(detail):
+# If the details are same - Right would move and left would stay fixed and would have no change
+# If the details are different - left would go forward and the new spot of would be copied in left 
+
+
+def sameDirSearch(detail):
 
     left = 0
     for right in range(1,len(detail)):
@@ -9,7 +13,7 @@ def meow(detail):
     return left + 1
 
 info = ["Python","Python","Java","Java","JavaScript","C",]
-count = meow(info)
+count = sameDirSearch(info)
 print(info[:count])
 
 
