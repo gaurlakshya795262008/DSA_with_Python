@@ -1,0 +1,8 @@
+Queue works on First in First out - FIFO
+
+Priority queue sevres the item that is important and here lower number has highest priority!
+
+
+
+
+
