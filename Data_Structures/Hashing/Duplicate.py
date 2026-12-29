@@ -15,8 +15,8 @@ signUps = [
 ]
 
 def cleaner(emails):
-    uniqueValue = []
-    seen = set()
+    uniqueValue = [] #O(n) Speed
+    seen = set() #O(1) Speed
 
     for email in emails:
         if email not in seen:

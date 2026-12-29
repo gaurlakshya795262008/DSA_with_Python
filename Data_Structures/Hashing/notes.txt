@@ -11,3 +11,6 @@ Hashing formula -
      box = hash(key)% total_boxes
      store(box,value)
 
+# When you have to make the things faster - you have to make the list replaced by Dictonary or set
+
+
