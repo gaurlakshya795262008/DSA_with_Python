@@ -1,0 +1,6 @@
+Hash is the built-in function
+Hashing contains = Hash Table and  Hash functions
+Hash Function is the formula that would convert data into the numbers
+
+
+
