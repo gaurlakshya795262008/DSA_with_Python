@@ -15,7 +15,7 @@ def side_window(prices,window_size):
 
         print(f"Window : {window} = {current_total}")
 
-        if current_total == best_total:
+        if current_total > best_total:
             best_total = current_total
 
     return best_total
