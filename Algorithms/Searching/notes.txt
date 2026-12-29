@@ -1,0 +1,14 @@
+#Searching
+1. Linear Search - O(n)
+2. Binary Search - needs shorted list - O(log n)
+
+
+
+
+
+
+
+
+
+
+
