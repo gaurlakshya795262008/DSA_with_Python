@@ -2,5 +2,12 @@ Hash is the built-in function
 Hashing contains = Hash Table and  Hash functions
 Hash Function is the formula that would convert data into the numbers
 
+1. Use Dictonary - when you have to store user's data by email and to find the number of items exists
 
+2. Use set - when to check whether the user is online or offline and when you have to remove the duplicate value or to contain the only unique values
+
+Hashing formula -
+
+     box = hash(key)% total_boxes
+     store(box,value)
 
